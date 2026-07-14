@@ -28,6 +28,8 @@ IP reputation analysis
 Incident escalation
 Firewall rule implementation
 
+
+
 Defensive Security Concepts Covered
 
 Preventing Attacks
@@ -40,6 +42,8 @@ System updates and patching
 Firewalls
 Intrusion Prevention Systems (IPS)
 
+
+
 Detecting Attacks
 
 Detection mechanisms help identify malicious activity through:
@@ -49,6 +53,9 @@ Network monitoring
 SIEM platforms
 Threat Intelligence
 SOC monitoring
+
+
+
 
 Security Operations Center (SOC)
 
@@ -120,7 +127,9 @@ The organization uses a Security Information and Event Management (SIEM) platfor
 
 My objective was to determine whether any alerts represented genuine malicious activity and respond appropriately.
 
+
 Task 1 — Review SIEM Dashboard
+
 Objective
 
 Review incoming SIEM alerts and determine whether suspicious activity exists.
@@ -146,11 +155,12 @@ Important Alerts
 Purose : To learn how SOC analysts differentiate between normal user behavior and indicators of compromise.
 
 Result : Successfully identified the suspicious IP address: 143.110.250.149
-Screenshot
+
 
 Screenshot : SIEM Dashboard showing suspicious alerts.
 
 <img width="815" height="923" alt="image" src="https://github.com/user-attachments/assets/e4d4f1cf-90e5-4973-9885-abae89a9f2d5" />
+
 
 
 Task 2 — Investigate IP Reputation
@@ -185,6 +195,8 @@ Screenshot : IP reputation lookup confirming the malicious IP.
 <img width="799" height="700" alt="image" src="https://github.com/user-attachments/assets/58b5eeae-0d0b-462d-b3c9-038d7692a8f1" />
 
 
+
+
 Task 3 — Escalate the Incident
 
 Objective
@@ -209,6 +221,8 @@ Result : Incident successfully escalated to the SOC Team Lead.
 Screenshot : SOC escalation screen.
 
 <img width="567" height="477" alt="image" src="https://github.com/user-attachments/assets/a13b7a7f-258a-4353-9be2-1abf72db4343" />
+
+
 
 
 Task 4 — Block the Malicious IP
@@ -281,6 +295,7 @@ Blocking malicious IP addresses at the firewall helps prevent attackers from mai
 5. Documentation Is Essential
 
 Every stage of the investigation—from alert review through containment—should be documented to support incident reporting and future investigations.
+
 
 Outcome
 

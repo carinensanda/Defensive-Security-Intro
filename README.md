@@ -4,7 +4,7 @@ Platform: TryHackMe
 Room: Introduction to Defensive Security
 Category: Blue Team | Security Operations Center (SOC) | Defensive Security
 Difficulty: Beginner
-Status: ✅ Completed
+Status: Completed
 
 Overview
 
@@ -27,7 +27,9 @@ Alert investigation
 IP reputation analysis
 Incident escalation
 Firewall rule implementation
+
 Defensive Security Concepts Covered
+
 Preventing Attacks
 
 Preventive security controls reduce the likelihood of successful attacks by implementing:
@@ -37,6 +39,7 @@ Asset management
 System updates and patching
 Firewalls
 Intrusion Prevention Systems (IPS)
+
 Detecting Attacks
 
 Detection mechanisms help identify malicious activity through:
@@ -46,6 +49,7 @@ Network monitoring
 SIEM platforms
 Threat Intelligence
 SOC monitoring
+
 Security Operations Center (SOC)
 
 The room explained how a SOC continuously monitors an organization's infrastructure to detect and respond to cyber threats.
@@ -57,6 +61,8 @@ Investigating suspicious activity
 Identifying vulnerabilities
 Detecting unauthorized access
 Responding to security incidents
+
+
 Threat Intelligence
 
 Threat Intelligence involves collecting and analyzing information about attackers to better defend an organization.
@@ -68,6 +74,8 @@ Processing logs
 Analyzing attacker behavior
 Understanding Tactics, Techniques and Procedures (TTPs)
 Predicting future attacks
+
+
 Digital Forensics & Incident Response (DFIR)
 
 The room introduced the DFIR lifecycle.
@@ -87,6 +95,8 @@ Containment
 Eradication
 Recovery
 Post-Incident Review
+
+
 Malware Analysis
 
 The room introduced common malware categories:
@@ -99,6 +109,8 @@ Analysis approaches:
 
 Static Analysis
 Dynamic Analysis
+
+
 Practical Scenario
 Scenario
 
@@ -118,59 +130,63 @@ Opened the SIEM dashboard.
 Reviewed recent security events.
 Distinguished informational events from suspicious events.
 Identified repeated SSH authentication activity originating from the same external IP address.
+
+
 Important Alerts
-Time	Event
-Successful SSH authentication	143.110.250.149
-Unauthorized SSH connection attempt	143.110.250.149
-User John Doe successful login	Normal activity
-Multiple failed logins by John Doe	Benign (likely forgotten password)
-Password expired event	Informational
-Purpose
 
-To learn how SOC analysts differentiate between normal user behavior and indicators of compromise.
+| Time                                | Event                              |
+| ----------------------------------- | ---------------------------------- |
+| Successful SSH authentication       | 143.110.250.149                    |
+| Unauthorized SSH connection attempt | 143.110.250.149                    |
+| User John Doe successful login      | Normal activity                    |
+| Multiple failed logins by John Doe  | Benign (likely forgotten password) |
+| Password expired event              | Informational                      |
 
-Result
 
-Successfully identified the suspicious IP address:
+Purose : To learn how SOC analysts differentiate between normal user behavior and indicators of compromise.
 
-143.110.250.149
+Result : Successfully identified the suspicious IP address: 143.110.250.149
 Screenshot
 
-Insert Screenshot Here
+Screenshot : SIEM Dashboard showing suspicious alerts.
 
-SIEM Dashboard showing suspicious alerts.
+<img width="815" height="923" alt="image" src="https://github.com/user-attachments/assets/e4d4f1cf-90e5-4973-9885-abae89a9f2d5" />
+
 
 Task 2 — Investigate IP Reputation
+
 Objective
 
 Determine whether the identified IP address is malicious using threat intelligence.
 
 Actions Performed
+
 Submitted the IP address to the provided IP reputation tool.
 Reviewed threat intelligence information.
+
 Findings
-Property	Value
-IP Address	143.110.250.149
-Reputation	Malicious
-Confidence	100%
-ISP	China Mobile Communications Corporation
-Country	China
-City	Zhenjiang, Jiangsu
-Purpose
 
-To verify whether the observed network activity represents a legitimate threat before escalating the incident.
+| Property   | Value                                   |
+| ---------- | --------------------------------------- |
+| IP Address | 143.110.250.149                         |
+| Reputation | Malicious                               |
+| Confidence | 100%                                    |
+| ISP        | China Mobile Communications Corporation |
+| Country    | China                                   |
+| City       | Zhenjiang, Jiangsu                      |
 
-Result
 
-The IP was confirmed as malicious with 100% confidence.
+Purpose : To verify whether the observed network activity represents a legitimate threat before escalating the incident.
 
-Screenshot
+Result : The IP was confirmed as malicious with 100% confidence.
 
-Insert Screenshot Here
+Screenshot : IP reputation lookup confirming the malicious IP.
 
-IP reputation lookup confirming the malicious IP.
+<img width="799" height="700" alt="image" src="https://github.com/user-attachments/assets/58b5eeae-0d0b-462d-b3c9-038d7692a8f1" />
+
 
 Task 3 — Escalate the Incident
+
 Objective
 
 Escalate the confirmed security incident to the appropriate authority.
@@ -184,25 +200,19 @@ Nadia Watson — Security Consultant
 Carolyn Stone — Information Security Architect
 Will Griffin — SOC Team Lead
 
-Selected:
+Selected: Will Griffin (SOC Team Lead)
 
-Will Griffin (SOC Team Lead)
+Purpose : To demonstrate the importance of following an organization's incident response chain of command.
 
-Purpose
+Result : Incident successfully escalated to the SOC Team Lead.
 
-To demonstrate the importance of following an organization's incident response chain of command.
+Screenshot : SOC escalation screen.
 
-Result
+<img width="567" height="477" alt="image" src="https://github.com/user-attachments/assets/a13b7a7f-258a-4353-9be2-1abf72db4343" />
 
-Incident successfully escalated to the SOC Team Lead.
-
-Screenshot
-
-Insert Screenshot Here
-
-SOC escalation screen.
 
 Task 4 — Block the Malicious IP
+
 Objective
 
 Prevent additional unauthorized access attempts.
@@ -211,35 +221,29 @@ Actions Performed
 Opened the firewall management interface.
 Added the malicious IP address to the firewall block list.
 
-Blocked IP:
+Blocked IP : 143.110.250.149
 
-143.110.250.149
-Purpose
+Purpose : To contain the incident and prevent further communication from the malicious host.
 
-To contain the incident and prevent further communication from the malicious host.
+Result : The firewall successfully blocked the attacker.
 
-Result
+Screenshot : Firewall block list after adding the malicious IP.
 
-The firewall successfully blocked the attacker.
+<img width="778" height="694" alt="image" src="https://github.com/user-attachments/assets/401b97a2-ba76-474d-ae9a-98d56209a512" />
 
-Screenshot
-
-Insert Screenshot Here
-
-Firewall block list after adding the malicious IP.
 
 Challenge Completion
 
 After successfully blocking the malicious IP, the room returned the completion flag.
 
 THM{THREAT-BLOCKED}
-Screenshot
 
-Insert Screenshot Here
+Screenshot: Challenge completion screen displaying the flag.
 
-Challenge completion screen displaying the flag.
+<img width="620" height="234" alt="image" src="https://github.com/user-attachments/assets/e8821312-11f2-4b17-9808-f629f174dcf3" />
 
 Skills Demonstrated
+
 Defensive Security
 Blue Team Operations
 SOC Monitoring
@@ -252,6 +256,8 @@ Firewall Management
 Incident Response
 Security Documentation
 Critical Thinking
+
+
 Key Takeaways
 
 This room reinforced several essential concepts used daily by SOC analysts.
@@ -286,14 +292,19 @@ Performing threat intelligence analysis
 Escalating the incident correctly
 Blocking the attacker via firewall
 Completing the simulated SOC incident response workflow
+
 Technologies & Concepts Used
-Category	Tools / Concepts
-SIEM	Security Information and Event Management
-Threat Intelligence	IP Reputation Analysis
-Defensive Security	Blue Team Operations
-Incident Response	Detection, Escalation, Containment
-Network Security	Firewall Rules
-SOC	Alert Monitoring & Investigation
+
+| Category            | Tools / Concepts                          |
+| ------------------- | ----------------------------------------- |
+| SIEM                | Security Information and Event Management |
+| Threat Intelligence | IP Reputation Analysis                    |
+| Defensive Security  | Blue Team Operations                      |
+| Incident Response   | Detection, Escalation, Containment        |
+| Network Security    | Firewall Rules                            |
+| SOC                 | Alert Monitoring & Investigation          |
+
+
 About This Project
 
 This repository documents my hands-on cybersecurity labs completed through TryHackMe as part of my Blue Team learning journey. Each write-up demonstrates practical investigation techniques, incident response workflows, and security analysis skills while maintaining professional documentation standards suitable for recruiters and hiring managers.

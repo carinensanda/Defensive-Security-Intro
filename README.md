@@ -5,6 +5,8 @@ Room: Introduction to Defensive Security
 Category: Blue Team | Security Operations Center (SOC) | Defensive Security
 Difficulty: Beginner
 Status: Completed
+Project links : https://tryhackme.com/p/nsandyloo
+
 
 Overview
 
